@@ -1,0 +1,28 @@
+{
+  "prayers": [
+    {
+      "tick": 16,
+      "creature": "eve",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 85,
+      "creature": "1f8f7140",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 167,
+      "creature": "c38dfcb3",
+      "signal": 1,
+      "context": "danger"
+    }
+  ],
+  "myths": [],
+  "events": {
+    "births": 0,
+    "deaths": 0,
+    "discoveries": 30
+  }
+}

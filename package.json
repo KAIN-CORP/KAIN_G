@@ -1,0 +1,63 @@
+{
+  "name": "project-evolife",
+  "version": "0.1.0",
+  "description": "PROJECT EVOLIFE — GENESIS 0.1 Autonomous Artificial-Life Ecosystem Desktop Application",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "dev:backend": "python launch_evolife.py --port 8765",
+    "dev:frontend": "npm.cmd --prefix frontend run dev",
+    "build:frontend": "npm.cmd --prefix frontend run build",
+    "test:frontend": "npm.cmd --prefix frontend run test",
+    "start:desktop": "electron .",
+    "pack:desktop": "npm.cmd --prefix frontend run build && electron-builder --win --x64",
+    "test:backend": "python -m pytest tests/evolife -v"
+  },
+  "build": {
+    "appId": "com.kaincorp.evolife",
+    "productName": "PROJECT EVOLIFE",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "backend",
+        "to": "backend",
+        "filter": ["**/*", "!**/__pycache__/**"]
+      },
+      {
+        "from": "config",
+        "to": "config"
+      },
+      {
+        "from": "frontend/dist",
+        "to": "frontend/dist"
+      },
+      {
+        "from": "launch_evolife.py",
+        "to": "launch_evolife.py"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable",
+        "dir"
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

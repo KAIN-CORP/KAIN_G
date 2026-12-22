@@ -1,0 +1,325 @@
+{
+  "ticks": [
+    {
+      "tick": 10,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 1,
+      "season": "spring"
+    },
+    {
+      "tick": 20,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 30,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 40,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 50,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 60,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 70,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 80,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 90,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 100,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 2,
+      "season": "spring"
+    },
+    {
+      "tick": 110,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 3,
+      "season": "spring"
+    },
+    {
+      "tick": 120,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 3,
+      "season": "spring"
+    },
+    {
+      "tick": 130,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 3,
+      "season": "spring"
+    },
+    {
+      "tick": 140,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 3,
+      "season": "spring"
+    },
+    {
+      "tick": 150,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 3,
+      "season": "spring"
+    },
+    {
+      "tick": 160,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 3,
+      "season": "spring"
+    },
+    {
+      "tick": 170,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 4,
+      "season": "spring"
+    },
+    {
+      "tick": 180,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 4,
+      "season": "spring"
+    },
+    {
+      "tick": 190,
+      "pop": 42,
+      "humans": 2,
+      "discoveries": 4,
+      "season": "spring"
+    },
+    {
+      "tick": 200,
+      "pop": 43,
+      "humans": 2,
+      "discoveries": 5,
+      "season": "spring"
+    }
+  ],
+  "births": [],
+  "deaths": [],
+  "discoveries": [
+    {
+      "tick": 10,
+      "creature": "71a0b446",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 14,
+      "creature": "eve",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 14,
+      "creature": "feff7a79",
+      "discovery": "binding"
+    },
+    {
+      "tick": 18,
+      "creature": "9af09bbb",
+      "discovery": "binding"
+    },
+    {
+      "tick": 19,
+      "creature": "71a0b446",
+      "discovery": "binding"
+    },
+    {
+      "tick": 27,
+      "creature": "adam",
+      "discovery": "binding"
+    },
+    {
+      "tick": 42,
+      "creature": "a1b1ebcb",
+      "discovery": "binding"
+    },
+    {
+      "tick": 45,
+      "creature": "c38dfcb3",
+      "discovery": "binding"
+    },
+    {
+      "tick": 51,
+      "creature": "7941f0a4",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 58,
+      "creature": "a1b1ebcb",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 62,
+      "creature": "0c9aef68",
+      "discovery": "binding"
+    },
+    {
+      "tick": 94,
+      "creature": "c38310b6",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 103,
+      "creature": "0c9aef68",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 107,
+      "creature": "adam",
+      "discovery": "novel_fiber_wood"
+    },
+    {
+      "tick": 118,
+      "creature": "eddcff9c",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 119,
+      "creature": "feff7a79",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 126,
+      "creature": "9af09bbb",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 139,
+      "creature": "597c6577",
+      "discovery": "binding"
+    },
+    {
+      "tick": 144,
+      "creature": "c38dfcb3",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 150,
+      "creature": "597c6577",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 161,
+      "creature": "71a0b446",
+      "discovery": "novel_clay_wood"
+    },
+    {
+      "tick": 164,
+      "creature": "0784bf36",
+      "discovery": "binding"
+    },
+    {
+      "tick": 170,
+      "creature": "a2fde052",
+      "discovery": "binding"
+    },
+    {
+      "tick": 171,
+      "creature": "78e9646a",
+      "discovery": "binding"
+    },
+    {
+      "tick": 172,
+      "creature": "1f8f7140",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 185,
+      "creature": "2d661f34",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 188,
+      "creature": "a9eb6ef9",
+      "discovery": "binding"
+    },
+    {
+      "tick": 189,
+      "creature": "0b24e545",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 195,
+      "creature": "a2fde052",
+      "discovery": "grindstone"
+    },
+    {
+      "tick": 197,
+      "creature": "a2fde052",
+      "discovery": "novel_clay_fiber"
+    }
+  ],
+  "final_population": 43,
+  "final_humans": 2,
+  "genetic_drift": {
+    "0": 2
+  },
+  "tiers": {
+    "instinct": 19,
+    "net": 22,
+    "voice": 2
+  },
+  "species": {
+    "bear": 6,
+    "deer": 5,
+    "designed_beast": 1,
+    "elephant": 10,
+    "fox": 5,
+    "human": 2,
+    "rabbit": 5,
+    "wolf": 9
+  },
+  "discovery_progress": 5,
+  "genesis_unlocked": true,
+  "llm_calls": 5,
+  "real_world_actions": 1,
+  "signal_log_size": 228,
+  "prayers": 3,
+  "myths": 0
+}

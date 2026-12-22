@@ -1,0 +1,460 @@
+{
+  "34,10": [
+    "grindstone"
+  ],
+  "58,17": [
+    "binding"
+  ],
+  "19,45": [
+    "binding"
+  ],
+  "60,47": [
+    "binding"
+  ],
+  "59,51": [
+    "grindstone"
+  ],
+  "63,41": [
+    "grindstone"
+  ],
+  "3,2": [
+    "grindstone"
+  ],
+  "21,29": [
+    "grindstone"
+  ],
+  "62,5": [
+    "binding"
+  ],
+  "42,54": [
+    "binding"
+  ],
+  "19,36": [
+    "novel_fiber_stone"
+  ],
+  "45,52": [
+    "novel_clay_wood"
+  ],
+  "41,53": [
+    "novel_clay_wood"
+  ],
+  "54,59": [
+    "novel_fiber_wood"
+  ],
+  "53,33": [
+    "grindstone"
+  ],
+  "41,23": [
+    "grindstone"
+  ],
+  "53,36": [
+    "grindstone"
+  ],
+  "19,60": [
+    "binding"
+  ],
+  "7,19": [
+    "binding"
+  ],
+  "48,54": [
+    "novel_clay_fiber"
+  ],
+  "29,17": [
+    "grindstone"
+  ],
+  "57,8": [
+    "grindstone"
+  ],
+  "57,33": [
+    "grindstone"
+  ],
+  "47,25": [
+    "grindstone"
+  ],
+  "1,61": [
+    "binding"
+  ],
+  "26,58": [
+    "novel_clay_stone"
+  ],
+  "49,63": [
+    "grindstone"
+  ],
+  "58,47": [
+    "grindstone"
+  ],
+  "10,28": [
+    "grindstone"
+  ],
+  "51,18": [
+    "novel_clay_wood"
+  ],
+  "23,3": [
+    "binding"
+  ],
+  "63,31": [
+    "grindstone"
+  ],
+  "36,43": [
+    "grindstone"
+  ],
+  "6,23": [
+    "binding"
+  ],
+  "37,49": [
+    "grindstone"
+  ],
+  "28,14": [
+    "grindstone"
+  ],
+  "0,36": [
+    "novel_stone_wood"
+  ],
+  "42,56": [
+    "binding"
+  ],
+  "34,43": [
+    "grindstone"
+  ],
+  "56,35": [
+    "binding"
+  ],
+  "56,24": [
+    "grindstone"
+  ],
+  "48,12": [
+    "binding"
+  ],
+  "33,0": [
+    "grindstone"
+  ],
+  "4,4": [
+    "binding"
+  ],
+  "25,27": [
+    "binding"
+  ],
+  "50,5": [
+    "binding"
+  ],
+  "28,12": [
+    "binding"
+  ],
+  "60,0": [
+    "grindstone"
+  ],
+  "20,54": [
+    "binding"
+  ],
+  "11,49": [
+    "grindstone"
+  ],
+  "54,0": [
+    "grindstone"
+  ],
+  "45,41": [
+    "grindstone"
+  ],
+  "31,62": [
+    "grindstone"
+  ],
+  "28,62": [
+    "novel_clay_wood"
+  ],
+  "34,60": [
+    "novel_stone_wood"
+  ],
+  "34,63": [
+    "novel_stone_wood"
+  ],
+  "63,63": [
+    "novel_clay_fiber",
+    "novel_clay_stone",
+    "novel_clay_wood",
+    "novel_fiber_stone",
+    "novel_fiber_wood",
+    "novel_stone_wood"
+  ],
+  "0,57": [
+    "novel_fiber_stone"
+  ],
+  "28,58": [
+    "novel_clay_wood"
+  ],
+  "51,7": [
+    "novel_clay_fiber"
+  ],
+  "35,37": [
+    "novel_clay_wood"
+  ],
+  "39,63": [
+    "novel_clay_stone"
+  ],
+  "32,60": [
+    "novel_clay_wood"
+  ],
+  "14,52": [
+    "novel_clay_fiber"
+  ],
+  "37,46": [
+    "grindstone"
+  ],
+  "11,23": [
+    "binding"
+  ],
+  "44,19": [
+    "grindstone"
+  ],
+  "32,20": [
+    "grindstone"
+  ],
+  "39,17": [
+    "grindstone"
+  ],
+  "3,0": [
+    "grindstone"
+  ],
+  "59,12": [
+    "grindstone"
+  ],
+  "37,53": [
+    "grindstone"
+  ],
+  "58,46": [
+    "grindstone"
+  ],
+  "40,24": [
+    "binding"
+  ],
+  "30,16": [
+    "novel_clay_fiber"
+  ],
+  "56,34": [
+    "binding"
+  ],
+  "55,24": [
+    "novel_clay_wood"
+  ],
+  "62,30": [
+    "grindstone"
+  ],
+  "10,62": [
+    "binding"
+  ],
+  "35,34": [
+    "grindstone"
+  ],
+  "33,34": [
+    "binding"
+  ],
+  "31,38": [
+    "binding"
+  ],
+  "31,55": [
+    "grindstone"
+  ],
+  "63,50": [
+    "binding"
+  ],
+  "35,45": [
+    "novel_fiber_wood"
+  ],
+  "16,48": [
+    "grindstone"
+  ],
+  "50,52": [
+    "grindstone"
+  ],
+  "4,25": [
+    "grindstone"
+  ],
+  "48,43": [
+    "novel_clay_wood"
+  ],
+  "63,4": [
+    "binding"
+  ],
+  "62,3": [
+    "grindstone"
+  ],
+  "22,63": [
+    "grindstone"
+  ],
+  "8,60": [
+    "novel_fiber_stone"
+  ],
+  "61,0": [
+    "novel_clay_stone"
+  ],
+  "6,46": [
+    "novel_clay_wood"
+  ],
+  "24,41": [
+    "novel_clay_wood"
+  ],
+  "42,34": [
+    "grindstone"
+  ],
+  "44,62": [
+    "grindstone"
+  ],
+  "30,0": [
+    "binding"
+  ],
+  "1,6": [
+    "grindstone"
+  ],
+  "18,18": [
+    "grindstone"
+  ],
+  "4,2": [
+    "binding"
+  ],
+  "55,63": [
+    "binding"
+  ],
+  "63,58": [
+    "grindstone"
+  ],
+  "62,53": [
+    "novel_clay_wood"
+  ],
+  "46,1": [
+    "novel_clay_wood"
+  ],
+  "23,1": [
+    "novel_clay_wood"
+  ],
+  "59,0": [
+    "binding",
+    "novel_stone_wood"
+  ],
+  "63,0": [
+    "novel_clay_stone"
+  ],
+  "0,39": [
+    "novel_clay_fiber"
+  ],
+  "5,43": [
+    "novel_fiber_wood"
+  ],
+  "0,16": [
+    "novel_stone_wood"
+  ],
+  "0,0": [
+    "novel_clay_fiber"
+  ],
+  "61,60": [
+    "novel_clay_wood"
+  ],
+  "44,53": [
+    "novel_fiber_wood"
+  ],
+  "46,55": [
+    "novel_clay_stone"
+  ],
+  "59,43": [
+    "novel_clay_wood"
+  ],
+  "63,32": [
+    "novel_clay_stone"
+  ],
+  "62,63": [
+    "novel_clay_stone",
+    "novel_fiber_stone"
+  ],
+  "61,63": [
+    "novel_clay_wood"
+  ],
+  "63,24": [
+    "novel_fiber_stone"
+  ],
+  "60,32": [
+    "novel_clay_fiber"
+  ],
+  "63,61": [
+    "novel_fiber_stone",
+    "novel_stone_wood"
+  ],
+  "48,56": [
+    "novel_fiber_stone"
+  ],
+  "63,10": [
+    "novel_stone_wood"
+  ],
+  "63,12": [
+    "novel_clay_fiber"
+  ],
+  "62,35": [
+    "novel_fiber_stone"
+  ],
+  "63,62": [
+    "novel_clay_wood"
+  ],
+  "5,7": [
+    "binding"
+  ],
+  "20,25": [
+    "binding"
+  ],
+  "52,10": [
+    "binding"
+  ],
+  "45,20": [
+    "grindstone"
+  ],
+  "38,4": [
+    "grindstone"
+  ],
+  "37,50": [
+    "binding"
+  ],
+  "63,17": [
+    "grindstone"
+  ],
+  "21,63": [
+    "binding"
+  ],
+  "20,39": [
+    "grindstone"
+  ],
+  "41,0": [
+    "binding"
+  ],
+  "15,63": [
+    "binding"
+  ],
+  "1,58": [
+    "binding"
+  ],
+  "30,10": [
+    "grindstone"
+  ],
+  "45,54": [
+    "binding"
+  ],
+  "11,35": [
+    "grindstone"
+  ],
+  "1,40": [
+    "grindstone"
+  ],
+  "36,53": [
+    "binding"
+  ],
+  "33,38": [
+    "binding"
+  ],
+  "38,46": [
+    "novel_fiber_wood"
+  ],
+  "15,48": [
+    "grindstone"
+  ],
+  "52,55": [
+    "novel_clay_wood"
+  ],
+  "59,2": [
+    "grindstone"
+  ]
+}

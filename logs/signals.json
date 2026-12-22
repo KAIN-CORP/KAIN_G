@@ -1,0 +1,1592 @@
+{
+  "log": [
+    {
+      "tick": 3,
+      "emitter": "7941f0a4",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 3,
+      "emitter": "1c1fc79a",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 5,
+      "emitter": "15c5f73f",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 5,
+      "emitter": "a1b1ebcb",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 7,
+      "emitter": "059947be",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 9,
+      "emitter": "059947be",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 11,
+      "emitter": "059947be",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 12,
+      "emitter": "a9eb6ef9",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 14,
+      "emitter": "feff7a79",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 15,
+      "emitter": "0c9aef68",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 16,
+      "emitter": "adam",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 16,
+      "emitter": "eve",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 17,
+      "emitter": "71a0b446",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 19,
+      "emitter": "0c9aef68",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 19,
+      "emitter": "15c5f73f",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 20,
+      "emitter": "7941f0a4",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 21,
+      "emitter": "eddcff9c",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 22,
+      "emitter": "1c1fc79a",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 23,
+      "emitter": "0784bf36",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 24,
+      "emitter": "2d661f34",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 25,
+      "emitter": "7941f0a4",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 28,
+      "emitter": "0c9aef68",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 28,
+      "emitter": "1c1fc79a",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 30,
+      "emitter": "0c9aef68",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 30,
+      "emitter": "059947be",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 31,
+      "emitter": "7941f0a4",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 31,
+      "emitter": "eddcff9c",
+      "signal": 0,
+      "context": "danger"
+    },
+    {
+      "tick": 31,
+      "emitter": "2d661f34",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 32,
+      "emitter": "1f8f7140",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 34,
+      "emitter": "adam",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 34,
+      "emitter": "feff7a79",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 36,
+      "emitter": "597c6577",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 38,
+      "emitter": "a1b1ebcb",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 40,
+      "emitter": "78e9646a",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 41,
+      "emitter": "a1b1ebcb",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 42,
+      "emitter": "1f8f7140",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 42,
+      "emitter": "0c9aef68",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 42,
+      "emitter": "2d661f34",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 43,
+      "emitter": "78e9646a",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 46,
+      "emitter": "059947be",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 47,
+      "emitter": "0c9aef68",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 47,
+      "emitter": "1c1fc79a",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 48,
+      "emitter": "eddcff9c",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 50,
+      "emitter": "597c6577",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 50,
+      "emitter": "a1b1ebcb",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 51,
+      "emitter": "7941f0a4",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 52,
+      "emitter": "c38310b6",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 53,
+      "emitter": "a1b1ebcb",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 54,
+      "emitter": "0c9aef68",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 54,
+      "emitter": "0784bf36",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 54,
+      "emitter": "1c1fc79a",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 56,
+      "emitter": "eddcff9c",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 57,
+      "emitter": "a2fde052",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 58,
+      "emitter": "2d661f34",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 60,
+      "emitter": "0b24e545",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 60,
+      "emitter": "1c1fc79a",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 62,
+      "emitter": "a2fde052",
+      "signal": 1,
+      "context": "danger"
+    },
+    {
+      "tick": 64,
+      "emitter": "a9eb6ef9",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 64,
+      "emitter": "a1b1ebcb",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 66,
+      "emitter": "adam",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 66,
+      "emitter": "a2fde052",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 66,
+      "emitter": "7941f0a4",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 66,
+      "emitter": "1c1fc79a",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 67,
+      "emitter": "adam",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 67,
+      "emitter": "0c9aef68",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 68,
+      "emitter": "7941f0a4",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 68,
+      "emitter": "9af09bbb",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 69,
+      "emitter": "059947be",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 70,
+      "emitter": "15c5f73f",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 71,
+      "emitter": "adam",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 72,
+      "emitter": "eve",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 72,
+      "emitter": "c38310b6",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 72,
+      "emitter": "a1b1ebcb",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 74,
+      "emitter": "eve",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 75,
+      "emitter": "a1b1ebcb",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 76,
+      "emitter": "597c6577",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 76,
+      "emitter": "dbfab009",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 78,
+      "emitter": "a2fde052",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 80,
+      "emitter": "7941f0a4",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 82,
+      "emitter": "a2fde052",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 83,
+      "emitter": "0c9aef68",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 83,
+      "emitter": "feff7a79",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 83,
+      "emitter": "78e9646a",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 83,
+      "emitter": "2d661f34",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 84,
+      "emitter": "0c9aef68",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 84,
+      "emitter": "0b24e545",
+      "signal": 0,
+      "context": "danger"
+    },
+    {
+      "tick": 85,
+      "emitter": "1f8f7140",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 85,
+      "emitter": "c38310b6",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 85,
+      "emitter": "0784bf36",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 86,
+      "emitter": "9af09bbb",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 86,
+      "emitter": "eddcff9c",
+      "signal": 0,
+      "context": "danger"
+    },
+    {
+      "tick": 87,
+      "emitter": "c38dfcb3",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 88,
+      "emitter": "a9eb6ef9",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 88,
+      "emitter": "1c1fc79a",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 89,
+      "emitter": "feff7a79",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 89,
+      "emitter": "0784bf36",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 90,
+      "emitter": "597c6577",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 92,
+      "emitter": "eve",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 93,
+      "emitter": "1c1fc79a",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 94,
+      "emitter": "dbfab009",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 94,
+      "emitter": "a1b1ebcb",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 96,
+      "emitter": "1f8f7140",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 98,
+      "emitter": "feff7a79",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 99,
+      "emitter": "78e9646a",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 100,
+      "emitter": "eddcff9c",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 100,
+      "emitter": "71a0b446",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 100,
+      "emitter": "a1b1ebcb",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 101,
+      "emitter": "dbfab009",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 102,
+      "emitter": "597c6577",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 103,
+      "emitter": "eve",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 103,
+      "emitter": "c38dfcb3",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 103,
+      "emitter": "71a0b446",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 104,
+      "emitter": "adam",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 104,
+      "emitter": "7941f0a4",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 104,
+      "emitter": "1c1fc79a",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 105,
+      "emitter": "1c1fc79a",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 106,
+      "emitter": "1c1fc79a",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 107,
+      "emitter": "15c5f73f",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 107,
+      "emitter": "2d661f34",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 108,
+      "emitter": "597c6577",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 108,
+      "emitter": "a2fde052",
+      "signal": 7,
+      "context": "danger"
+    },
+    {
+      "tick": 108,
+      "emitter": "c38dfcb3",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 109,
+      "emitter": "71a0b446",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 111,
+      "emitter": "9af09bbb",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 112,
+      "emitter": "feff7a79",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 112,
+      "emitter": "059947be",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 113,
+      "emitter": "a2fde052",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 114,
+      "emitter": "7941f0a4",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 115,
+      "emitter": "c38310b6",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 116,
+      "emitter": "0784bf36",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 116,
+      "emitter": "eddcff9c",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 117,
+      "emitter": "1c1fc79a",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 118,
+      "emitter": "78e9646a",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 119,
+      "emitter": "a1b1ebcb",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 121,
+      "emitter": "c38310b6",
+      "signal": 7,
+      "context": "danger"
+    },
+    {
+      "tick": 122,
+      "emitter": "15c5f73f",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 125,
+      "emitter": "059947be",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 126,
+      "emitter": "15c5f73f",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 126,
+      "emitter": "0784bf36",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 130,
+      "emitter": "1f8f7140",
+      "signal": 1,
+      "context": "danger"
+    },
+    {
+      "tick": 131,
+      "emitter": "78e9646a",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 131,
+      "emitter": "2d661f34",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 132,
+      "emitter": "eve",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 132,
+      "emitter": "1c1fc79a",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 133,
+      "emitter": "0784bf36",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 133,
+      "emitter": "059947be",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 134,
+      "emitter": "a2fde052",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 135,
+      "emitter": "feff7a79",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 137,
+      "emitter": "0c9aef68",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 138,
+      "emitter": "a9eb6ef9",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 138,
+      "emitter": "9af09bbb",
+      "signal": 1,
+      "context": "danger"
+    },
+    {
+      "tick": 139,
+      "emitter": "15c5f73f",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 140,
+      "emitter": "78e9646a",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 141,
+      "emitter": "a1b1ebcb",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 142,
+      "emitter": "a9eb6ef9",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 143,
+      "emitter": "0784bf36",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 144,
+      "emitter": "15c5f73f",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 144,
+      "emitter": "eddcff9c",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 147,
+      "emitter": "1f8f7140",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 148,
+      "emitter": "c38dfcb3",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 150,
+      "emitter": "9af09bbb",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 150,
+      "emitter": "0784bf36",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 151,
+      "emitter": "597c6577",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 152,
+      "emitter": "adam",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 155,
+      "emitter": "eddcff9c",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 155,
+      "emitter": "a1b1ebcb",
+      "signal": 1,
+      "context": "danger"
+    },
+    {
+      "tick": 156,
+      "emitter": "eddcff9c",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 156,
+      "emitter": "059947be",
+      "signal": 8,
+      "context": "social"
+    },
+    {
+      "tick": 157,
+      "emitter": "adam",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 157,
+      "emitter": "0c9aef68",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 157,
+      "emitter": "0784bf36",
+      "signal": 0,
+      "context": "danger"
+    },
+    {
+      "tick": 157,
+      "emitter": "a1b1ebcb",
+      "signal": 4,
+      "context": "danger"
+    },
+    {
+      "tick": 158,
+      "emitter": "eve",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 160,
+      "emitter": "a9eb6ef9",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 161,
+      "emitter": "adam",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 161,
+      "emitter": "71a0b446",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 162,
+      "emitter": "059947be",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 163,
+      "emitter": "1c1fc79a",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 164,
+      "emitter": "c38dfcb3",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 164,
+      "emitter": "0784bf36",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 165,
+      "emitter": "71a0b446",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 167,
+      "emitter": "eve",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 167,
+      "emitter": "0c9aef68",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 167,
+      "emitter": "c38dfcb3",
+      "signal": 1,
+      "context": "danger"
+    },
+    {
+      "tick": 167,
+      "emitter": "feff7a79",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 168,
+      "emitter": "0b24e545",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 168,
+      "emitter": "9af09bbb",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 170,
+      "emitter": "adam",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 170,
+      "emitter": "7941f0a4",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 170,
+      "emitter": "15c5f73f",
+      "signal": 2,
+      "context": "social"
+    },
+    {
+      "tick": 172,
+      "emitter": "a9eb6ef9",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 172,
+      "emitter": "eddcff9c",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 173,
+      "emitter": "78e9646a",
+      "signal": 3,
+      "context": "social"
+    },
+    {
+      "tick": 174,
+      "emitter": "0784bf36",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 175,
+      "emitter": "0c9aef68",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 175,
+      "emitter": "a9eb6ef9",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 176,
+      "emitter": "1c1fc79a",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 179,
+      "emitter": "15c5f73f",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 179,
+      "emitter": "feff7a79",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 180,
+      "emitter": "78e9646a",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 181,
+      "emitter": "597c6577",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 181,
+      "emitter": "71a0b446",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 183,
+      "emitter": "0c9aef68",
+      "signal": 6,
+      "context": "social"
+    },
+    {
+      "tick": 183,
+      "emitter": "dbfab009",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 184,
+      "emitter": "adam",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 184,
+      "emitter": "a9eb6ef9",
+      "signal": 5,
+      "context": "social"
+    },
+    {
+      "tick": 184,
+      "emitter": "2d661f34",
+      "signal": 1,
+      "context": "danger"
+    },
+    {
+      "tick": 186,
+      "emitter": "c38310b6",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 186,
+      "emitter": "0784bf36",
+      "signal": 8,
+      "context": "danger"
+    },
+    {
+      "tick": 188,
+      "emitter": "15c5f73f",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 188,
+      "emitter": "78e9646a",
+      "signal": 7,
+      "context": "social"
+    },
+    {
+      "tick": 188,
+      "emitter": "a1b1ebcb",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 189,
+      "emitter": "0784bf36",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 189,
+      "emitter": "71a0b446",
+      "signal": 6,
+      "context": "danger"
+    },
+    {
+      "tick": 190,
+      "emitter": "a1b1ebcb",
+      "signal": 0,
+      "context": "danger"
+    },
+    {
+      "tick": 191,
+      "emitter": "597c6577",
+      "signal": 7,
+      "context": "danger"
+    },
+    {
+      "tick": 192,
+      "emitter": "597c6577",
+      "signal": 5,
+      "context": "danger"
+    },
+    {
+      "tick": 192,
+      "emitter": "c38310b6",
+      "signal": 3,
+      "context": "danger"
+    },
+    {
+      "tick": 193,
+      "emitter": "dbfab009",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 194,
+      "emitter": "15c5f73f",
+      "signal": 0,
+      "context": "social"
+    },
+    {
+      "tick": 195,
+      "emitter": "0c9aef68",
+      "signal": 4,
+      "context": "social"
+    },
+    {
+      "tick": 195,
+      "emitter": "7941f0a4",
+      "signal": 1,
+      "context": "social"
+    },
+    {
+      "tick": 196,
+      "emitter": "dbfab009",
+      "signal": 9,
+      "context": "social"
+    },
+    {
+      "tick": 196,
+      "emitter": "2d661f34",
+      "signal": 2,
+      "context": "danger"
+    },
+    {
+      "tick": 197,
+      "emitter": "1f8f7140",
+      "signal": 7,
+      "context": "danger"
+    },
+    {
+      "tick": 197,
+      "emitter": "eddcff9c",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 197,
+      "emitter": "2d661f34",
+      "signal": 9,
+      "context": "danger"
+    },
+    {
+      "tick": 198,
+      "emitter": "0b24e545",
+      "signal": 4,
+      "context": "danger"
+    }
+  ],
+  "meanings": {
+    "15c5f73f": {
+      "0": {
+        "social": 1.0
+      }
+    },
+    "1c1fc79a": {
+      "0": {
+        "social": 1.0
+      }
+    },
+    "69176079": {
+      "7": {
+        "social": 1.0
+      },
+      "8": {
+        "social": 1.0
+      },
+      "9": {
+        "social": 1.0
+      }
+    },
+    "5e9f1e1f": {
+      "7": {
+        "social": 1.0
+      },
+      "8": {
+        "social": 2.0
+      },
+      "9": {
+        "social": 1.0
+      }
+    },
+    "eve": {
+      "0": {
+        "social": 2.0
+      },
+      "7": {
+        "social": 2.0
+      },
+      "6": {
+        "social": 1.0
+      },
+      "3": {
+        "social": 2.0
+      },
+      "9": {
+        "social": 1.0
+      },
+      "1": {
+        "social": 2.0
+      },
+      "5": {
+        "social": 3.0
+      }
+    },
+    "71a0b446": {
+      "0": {
+        "social": 1.0
+      },
+      "8": {
+        "social": 1.0
+      }
+    },
+    "adam": {
+      "8": {
+        "social": 2.0
+      },
+      "7": {
+        "social": 2.0
+      },
+      "5": {
+        "social": 3.0
+      },
+      "9": {
+        "social": 2.0
+      },
+      "3": {
+        "social": 1.0
+      },
+      "6": {
+        "social": 1.0
+      }
+    },
+    "c38310b6": {
+      "9": {
+        "social": 1.0
+      }
+    },
+    "f7191470": {
+      "7": {
+        "social": 1.0
+      },
+      "9": {
+        "social": 1.0
+      },
+      "5": {
+        "social": 1.0
+      }
+    },
+    "e6f22be6": {
+      "4": {
+        "social": 1.0
+      }
+    },
+    "77939ba1": {
+      "6": {
+        "social": 1.0
+      }
+    },
+    "06b69df9": {
+      "3": {
+        "social": 1.0
+      },
+      "9": {
+        "social": 1.0
+      }
+    },
+    "25f8174d": {
+      "8": {
+        "danger": 1.0
+      }
+    },
+    "c38dfcb3": {
+      "8": {
+        "danger": 1.0
+      }
+    },
+    "a1b1ebcb": {
+      "0": {
+        "social": 1.0
+      },
+      "1": {
+        "social": 1.0
+      }
+    },
+    "dbfab009": {
+      "3": {
+        "danger": 1.0
+      },
+      "8": {
+        "danger": 1.0
+      }
+    },
+    "ef97515b": {
+      "6": {
+        "social": 2.0
+      },
+      "5": {
+        "social": 1.0
+      }
+    },
+    "a9eb6ef9": {
+      "8": {
+        "social": 1.0
+      },
+      "9": {
+        "social": 1.0
+      },
+      "7": {
+        "social": 1.0
+      },
+      "1": {
+        "social": 1.0
+      },
+      "0": {
+        "social": 1.0
+      },
+      "3": {
+        "social": 1.0
+      },
+      "6": {
+        "social": 1.0
+      }
+    },
+    "9af09bbb": {
+      "7": {
+        "social": 1.0
+      }
+    },
+    "5ae269a1": {
+      "7": {
+        "danger": 1.0
+      },
+      "6": {
+        "danger": 1.0
+      }
+    },
+    "e3754780": {
+      "1": {
+        "social": 1.0
+      },
+      "4": {
+        "danger": 1.0
+      },
+      "6": {
+        "social": 1.0
+      }
+    },
+    "6647b142": {
+      "3": {
+        "social": 1.0
+      }
+    },
+    "0b24e545": {
+      "0": {
+        "social": 1.0
+      }
+    },
+    "c905d5aa": {
+      "9": {
+        "danger": 1.0
+      }
+    },
+    "78e9646a": {
+      "4": {
+        "danger": 1.0
+      }
+    }
+  }
+}

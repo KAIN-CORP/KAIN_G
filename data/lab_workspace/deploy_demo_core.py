@@ -1,0 +1,24 @@
+"""Generated scientific utility for: Build a math app"""
+import math
+
+def summarize_series(values):
+    if not values:
+        return {'count': 0, 'mean': 0.0, 'std': 0.0}
+    n = len(values)
+    mean = sum(values) / n
+    var = sum((v - mean) ** 2 for v in values) / n
+    return {'count': n, 'mean': round(mean, 4), 'std': round(math.sqrt(var), 4)}
+
+def is_prime(n):
+    if n < 2:
+        return False
+    for d in range(2, int(math.isqrt(n)) + 1):
+        if n % d == 0:
+            return False
+    return True
+
+def solve_linear_system_2x2(a1, b1, c1, a2, b2, c2):
+    det = a1 * b2 - a2 * b1
+    if abs(det) < 1e-12:
+        raise ValueError('Singular 2x2 matrix')
+    return ((c1 * b2 - c2 * b1) / det, (a1 * c2 - a2 * c1) / det)

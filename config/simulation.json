@@ -1,0 +1,64 @@
+{
+  "simulation": {
+    "seed": 42,
+    "initial_population": 120,
+    "max_population": 5000,
+    "carrying_capacity": 1800,
+    "world_width": 120.0,
+    "world_height": 120.0,
+    "grid_resolution": 48,
+    "spatial_cell_size": 5.0,
+    "ticks_per_day": 120,
+    "days_per_season": 20,
+    "default_tps": 20.0,
+    "max_render_fps": 20.0,
+    "checkpoint_interval_ticks": 100,
+    "max_checkpoints_retained": 20,
+    "keep_running_on_ui_close": true
+  },
+  "genetics": {
+    "mutation_rate": 0.14,
+    "mutation_sigma": 0.08,
+    "strategy_shift_prob": 0.03,
+    "recombination_rate": 0.75,
+    "reproduction_energy_threshold": 0.62,
+    "reproduction_min_age": 35,
+    "reproduction_cooldown": 45,
+    "reproduction_energy_cost": 0.28,
+    "sexual_reproduction_radius": 6.5
+  },
+  "learning": {
+    "discount_factor": 0.85,
+    "exploration_epsilon_base": 0.12,
+    "social_observation_radius": 7.5,
+    "imitation_blend": 0.25
+  },
+  "environment": {
+    "resource_regrowth_rate": 0.022,
+    "energy_vent_count": 10,
+    "obstacle_count": 32,
+    "habitat_count": 8,
+    "hazard_probability": 0.015,
+    "weather_change_probability": 0.025
+  },
+  "security": {
+    "allow_outbound_network": false,
+    "network_allowlist": [
+      "api.github.com",
+      "docs.python.org",
+      "fastapi.tiangolo.com",
+      "react.dev"
+    ],
+    "allow_software_install": false,
+    "allow_external_file_writes": false,
+    "allow_deployments": false,
+    "terminal_timeout_seconds": 5,
+    "terminal_max_memory_mb": 256,
+    "emergency_stop": false
+  },
+  "database": {
+    "backend": "sqlite",
+    "sqlite_path": "C:\\Users\\kavin\\AppData\\Local\\Temp\\pytest-of-kavin\\pytest-4\\test_rest_and_websocket_integr0\\test_evolife.sqlite",
+    "postgresql_dsn_env": "EVOLIFE_POSTGRES_DSN"
+  }
+}

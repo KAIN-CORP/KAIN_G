@@ -1,0 +1,10 @@
+FINAL: {
+  "final_population": 128,
+  "final_humans": 1,
+  "discovery_progress": 8,
+  "genesis_unlocked": true,
+  "llm_calls": 47
+}
+births 105 deaths 20 disc 56
+pop 128 humans 1 disc 8 gen {'0': 1} llm 47
+Counter({'health': 20})
