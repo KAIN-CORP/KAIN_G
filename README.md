@@ -1,37 +1,40 @@
-# Genesis Simulation
+# KAIN_G · Project EVOLIFE
 
-A multi-phase artificial life simulation: evolving neural nets decide actions, SQLite memory stores experience, and an LLM voices (never decides) first-person narration.
+An artificial life research environment with a Python simulation backend, a React and TypeScript interface, and an Electron desktop shell. The project also includes the standalone Second Earth experience.
 
-## Run
-```bash
-python run_sim.py 500 42
-```
-Outputs: `logs/run_log.json`, `logs/signals.json`, `data/god_state.json`, `data/memory/*.sqlite`.
+## Getting started
 
-## Dashboard (God channel)
-```bash
-RUN_SIM=1 SIM_TICKS=500 python -m sim.dashboard
-# open http://127.0.0.1:5000
-```
+Install Python, Node.js and npm. From the repository root on Windows PowerShell run
 
-## Tests
-```bash
-python tests/test_phase0.py  # etc.
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+npm.cmd install
+npm.cmd --prefix frontend install
+npm.cmd --prefix frontend run build
+npm.cmd run start:desktop
 ```
 
-## LLM
-Set `OPENAI_API_KEY` (and optionally `OPENAI_BASE_URL`, `OPENAI_MODEL`) in `.env` or environment. Without a key, voice layer uses deterministic fallback narration.
+To run the backend separately, use `python launch_evolife.py --port 8765` and open `http://127.0.0.1:8765`. Second Earth can also be opened from `Second Earth.html`.
 
-## Architecture
-- `sim/world.py` terrain, biomes, climate, weather, day/night, seasons, hazards, resources
-- `sim/neural.py` small genetic neural net
-- `sim/creature.py` instinct/net/voice tiers
-- `sim/memory.py` per-individual SQLite memory
-- `sim/population.py` reproduction, evolution, tiers
-- `sim/communication.py` emergent signals
-- `sim/discovery.py` combinable objects, shared writing
-- `sim/llm_voice.py` LLM narration + self-concept
-- `sim/god.py` God channel, miracles, prayers, myths
-- `sim/actions.py` bounded real-world actions
-- `sim/genesis_creatures.py` Phase 12 creature design
-- `sim/dashboard.py` Flask dashboard
+## Project map
+
+- `backend/` contains the API and simulation engine.
+- `frontend/` contains the web interface and Second Earth renderer.
+- `electron/` contains the desktop shell.
+- `sim/` preserves the earlier simulation prototype.
+
+See [architecture](ARCHITECTURE.md) and [the EVOLIFE guide](README_EVOLIFE.md) for packaging, simulation details and limitations.
+
+## Configuration
+
+Copy `.env.example` to `.env` only if you need its optional settings. Keep API keys out of Git. Some narration features use external providers when configured.
+
+## Project information
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+## License
+
+No project license has been specified yet. Check with the maintainers before reusing or distributing the project.
