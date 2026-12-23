@@ -156,6 +156,12 @@ class TerminalSandbox:
         return []
 
     def execute_python(self, code: str, filename: str = "experiment.py") -> Dict[str, Any]:
+        if not self.security.allow_terminal_execution:
+            return {
+                "ok": False, "blocked": True, "filename": filename,
+                "stdout": "", "stderr": "Host code execution is disabled by configuration.",
+                "exit_code": -1, "duration_ms": 0.0,
+            }
         if self.security.emergency_stop:
             return {
                 "ok": False,

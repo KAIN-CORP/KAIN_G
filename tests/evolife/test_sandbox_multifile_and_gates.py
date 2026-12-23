@@ -8,11 +8,12 @@ import pytest
 from backend.agents.console import CreatorConsole
 from backend.agents.dev_agents import DevAgentOrchestrator
 from backend.api.app import create_app
+from backend.config import SecurityParams
 from backend.lab.terminal_sandbox import TerminalSandbox
 
 
 def test_multifile_workspace_imports_and_sibling_safety(tmp_path: Path):
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     sb.save_file("math_helpers.py", "def cube(x):\n    return x * x * x\n")
     sb.save_file("pkg/submod.py", "def double(x):\n    return x * 2\n")
 
@@ -32,7 +33,7 @@ def test_multifile_workspace_imports_and_sibling_safety(tmp_path: Path):
 
 
 def test_workspace_file_management_and_traversal_blocks(tmp_path: Path):
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     sb.save_file("alpha.py", "print('a')\n")
     assert any(f["name"] == "alpha.py" for f in sb.list_files())
 
@@ -101,7 +102,7 @@ def test_dev_agents_and_console_llm_with_graceful_fallback(temp_sim, tmp_path: P
             "text": '{"core_code": "def add_two(a, b):\\n    return a + b\\n", "test_code": "from llm_calc_core import add_two\\nassert add_two(2, 3) == 5\\nprint(\'ALL_TESTS_PASSED\')\\n"}',
         },
     )
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     dev = DevAgentOrchestrator(sb)
     res_llm = dev.build_application("Build an adder", app_name="llm_calc")
     assert res_llm["test_passed"] is True

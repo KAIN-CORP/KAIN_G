@@ -15,6 +15,7 @@ from backend.agents.console import CreatorConsole
 from backend.agents.dev_agents import DevAgentOrchestrator
 from backend.agents.permissions import PermissionGate
 from backend.agents.voice import VoiceNarrator
+from backend.api.local_access import DEV_ORIGINS, LocalAccessMiddleware
 from backend.config import ROOT_DIR, get_llm_credentials, save_config
 from backend.engine.simulation import SimulationEngine
 from backend.engine.world import SELECTION_PRESSURES, WEATHERS
@@ -57,11 +58,12 @@ def create_app(sim: Optional[SimulationEngine] = None, auto_start: bool = False)
     app = FastAPI(title="PROJECT EVOLIFE — GENESIS 0.1", version="0.1.0", lifespan=lifespan)
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=["*"],
-        allow_credentials=True,
+        allow_origins=sorted(DEV_ORIGINS),
+        allow_credentials=False,
         allow_methods=["*"],
         allow_headers=["*"],
     )
+    app.add_middleware(LocalAccessMiddleware)
 
     app.state.sim = engine
     app.state.permissions = permissions

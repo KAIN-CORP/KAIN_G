@@ -13,7 +13,9 @@ export function avenue(canvas:HTMLCanvasElement,w:World,choose:(i:number)=>void)
  const sun=new T.DirectionalLight(0xffdfb1,2.2),ambient=new T.HemisphereLight(0xf1faff,0xffccab,1.55)
  sun.position.set(12,35,9)
  sun.castShadow=true
- sun.shadow.mapSize.set(2048,2048)
+ sun.shadow.mapSize.set(1024,1024)
+ sun.shadow.autoUpdate=false
+ let shadowTime=-1
  Object.assign(sun.shadow.camera,{left:-25,right:25,bottom:-28,top:28,near:.1,far:85})
  sun.shadow.normalBias=.025
  scene.add(sun,ambient)
@@ -125,7 +127,8 @@ export function avenue(canvas:HTMLCanvasElement,w:World,choose:(i:number)=>void)
   const a=walkers[i],home=(i%12-5.5)*4
   const shop=(((i%6-(side>0?2:0)+6)%6)-3)*12
   const work=i%6===1&&w.policy==='Forests'?8:shop
-  const destination=hour<6||hour>=21?home:hour>=12&&hour<14?-3+lane*3:hour>=17?12-lane*4:work
+  const mind=w.citizens[i]
+  const destination=mind?.level>=2?[0,0,-16,6,0,8][mind.goal]:hour<6||hour>=21?home:hour>=12&&hour<14?-3+lane*3:hour>=17?12-lane*4:work
   const curious=i===0&&!alert&&focus===-1&&w.chat.some(m=>m[1]==='Mira · Incoming')&&!w.chat.some(m=>m[1]==='Mira · Transit engineer')
   const dz=alert?0:curious?camera.position.z-3.35-a.z:(a.outbound?destination:home)-a.z
   let dx=side*(alert?9.25:6.4+lane*.93)-a.x
@@ -134,7 +137,7 @@ export function avenue(canvas:HTMLCanvasElement,w:World,choose:(i:number)=>void)
   if(alert)a.wait=0
   if(Math.hypot(dx,dz)<.1&&!alert&&!a.wait&&!curious){a.wait=2+i%5;a.outbound=!a.outbound}
   a.wait=Math.max(0,a.wait-dt)
-  const movingNow=focus!==i&&a.wait===0&&Math.hypot(dx,dz)>.02
+  const movingNow=!mind?.pause&&focus!==i&&a.wait===0&&Math.hypot(dx,dz)>.02
   if(movingNow){
    const step=Math.min(1,speed*dt/Math.hypot(dx,dz))
    a.x+=step*dx;a.z+=step*dz
@@ -199,6 +202,10 @@ export function avenue(canvas:HTMLCanvasElement,w:World,choose:(i:number)=>void)
    camera.position.copy(controls.target).add(new T.Vector3(index<12?.23:-.23,.16,1.58))
   },
   draw(renderer:T.WebGLRenderer,clock:number,keys:Set<string>){
+   if(clock-shadowTime>=.08){
+    sun.shadow.needsUpdate=true
+    shadowTime=clock
+   }
    const hour=timeOfDay(w),alert=!!warning(w)
    const daylight=T.MathUtils.clamp(.45+Math.sin((hour-6)*Math.PI/12)*1.05,.06,1)
    sky.setHex(alert?0x849199:0x84cfff).multiplyScalar(daylight)

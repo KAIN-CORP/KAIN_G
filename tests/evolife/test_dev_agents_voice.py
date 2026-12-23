@@ -6,11 +6,12 @@ from backend.agents.dev_agents import DevAgentOrchestrator
 from backend.agents.voice import VoiceNarrator
 from backend.engine.genetics import Genome
 from backend.engine.organism import Organism
+from backend.config import SecurityParams
 from backend.lab.terminal_sandbox import TerminalSandbox
 
 
 def test_dev_agents_all_domains_pass_isolated_sandbox(tmp_path: Path):
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     dev = DevAgentOrchestrator(sb)
 
     prompts = [

@@ -68,6 +68,7 @@ class EnvironmentParams(BaseModel):
 
 
 class SecurityParams(BaseModel):
+    allow_terminal_execution: bool = False
     allow_outbound_network: bool = False
     network_allowlist: List[str] = Field(
         default_factory=lambda: ["api.github.com", "docs.python.org", "fastapi.tiangolo.com", "react.dev"]

@@ -87,6 +87,7 @@ class PermissionGate:
         return {"emergency_stop": False}
 
     def revoke_all_external_permissions(self) -> Dict[str, Any]:
+        self.security.allow_terminal_execution = False
         self.security.allow_outbound_network = False
         self.security.allow_software_install = False
         self.security.allow_external_file_writes = False

@@ -9,7 +9,7 @@ from backend.lab.terminal_sandbox import TerminalSandbox
 
 
 def test_terminal_sandbox_blocks_forbidden_imports_and_timeouts(tmp_path: Path):
-    sec = SecurityParams(terminal_timeout_seconds=1)
+    sec = SecurityParams(terminal_timeout_seconds=1, allow_terminal_execution=True)
     sb = TerminalSandbox(workspace_dir=tmp_path / "ws", security=sec)
 
     bad = sb.execute_python("import subprocess\nprint('escape')\n", filename="bad.py")

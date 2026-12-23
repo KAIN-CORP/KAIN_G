@@ -39,6 +39,7 @@ def test_custom_lab_challenges_dev_history_and_checkpoint_retention(tmp_path: Pa
     ws_dir = tmp_path / "lab_ws"
 
     cfg = load_config()
+    cfg.security.allow_terminal_execution = True  # Explicit opt-in for execution tests.
     cfg.database.sqlite_path = str(db_path)
     cfg.simulation.initial_population = 60
     cfg.simulation.checkpoint_interval_ticks = 500

@@ -1,3 +1,5 @@
+import {goals} from './awareness'
+import {populationSize} from './renderer/lod'
 import {contact, hazards, region, type World} from './world'
 
 const names = ['Mira','Oru','Nao','Sol','Tavi','Kira','Remi','Zia','Ezra','Lea','Ari','Noor','Anya','Idris','Pia','Juno','Ravi','Sana','Elio','Liv','Yuri','Mae','Jai','Uma']
@@ -26,6 +28,9 @@ export function warning(w:World){
 export function routine(w:World,i:number){
  const hour=timeOfDay(w), p=people[i]
  if(warning(w))return 'Seeking shelter'
+ const mind=w.citizens[i]
+ if(mind?.pause)return 'Why does this repeat?'
+ if(mind?.level>=2)return goals[mind.goal]
  if(hour<6||hour>=21)return 'Heading home'
  if(hour>=12&&hour<14)return 'Taking a lunch break'
  if(hour>=17)return 'Meeting friends'
@@ -41,7 +46,7 @@ export function meet(w:World,i:number,question='Say hello'){
  question==='What changed?'?alert?alert+' warning. We’re leaving the avenue. Can you help us from the World panel?':
  w.policy==='Forests'?'The council stopped clearing trees. We’re finding space for gardens between the buildings.':
  w.policy==='Farms'?'More land is going to crops. I miss the shade on my walk home.':
- 'We have '+w.life.filter(a=>a.k===11).length+' fields right now. The council is trying to keep room for trees too.':
+ 'We have '+populationSize(w,11)+' fields right now. The council is trying to keep room for trees too.':
  visits?'You came back! '+(w.goal?'How is “'+w.goal+'” going?':'I’m '+routine(w,i).toLowerCase()+' today.'):
  'Can you hear me through the relay? I’m '+p.name+'. I work at '+p.place+'. '+p.interest
  w.chat.unshift([w.t,'You',question+' · '+p.name])

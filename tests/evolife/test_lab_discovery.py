@@ -7,11 +7,12 @@ from backend.engine.communication import CommunicationNetwork
 from backend.engine.genetics import Genome
 from backend.engine.organism import Organism
 from backend.lab.tasks import VirtualLab
+from backend.config import SecurityParams
 from backend.lab.terminal_sandbox import TerminalSandbox
 
 
 def test_discovery_verification_rejects_invalid_and_accepts_valid(tmp_path: Path):
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     lab = VirtualLab(sb)
 
     bad = lab.submit_attempt("res_opt_01", "org_1", [0.8, 0.1, 0.1], tick=5)
@@ -30,7 +31,7 @@ def test_discovery_verification_rejects_invalid_and_accepts_valid(tmp_path: Path
 
 
 def test_programming_exercise_verified_in_isolated_sandbox(tmp_path: Path):
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     lab = VirtualLab(sb)
     code = (
         "def solve(values, threshold):\n"
@@ -48,7 +49,7 @@ def test_programming_exercise_verified_in_isolated_sandbox(tmp_path: Path):
 
 def test_collaborative_lineage_navigation_programming_and_social_sharing(tmp_path: Path):
     rng = np.random.default_rng(77)
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     lab = VirtualLab(sb)
     comm = CommunicationNetwork()
 
@@ -106,7 +107,7 @@ def test_collaborative_lineage_navigation_programming_and_social_sharing(tmp_pat
 
 def test_dynamic_challenges_and_autonomous_pattern_math(tmp_path: Path):
     rng = np.random.default_rng(123)
-    sb = TerminalSandbox(workspace_dir=tmp_path)
+    sb = TerminalSandbox(workspace_dir=tmp_path, security=SecurityParams(allow_terminal_execution=True))
     lab = VirtualLab(sb)
 
     # Dynamic pattern_recognition (cubic: n^3)

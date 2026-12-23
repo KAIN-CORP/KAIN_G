@@ -17,6 +17,7 @@ from backend.engine.simulation import SimulationEngine
 @pytest.fixture
 def temp_config(tmp_path: Path) -> AppConfig:
     cfg = load_config()
+    cfg.security.allow_terminal_execution = True  # Explicit opt-in for execution tests.
     cfg.database.sqlite_path = str(tmp_path / "test_evolife.sqlite")
     cfg.simulation.initial_population = 120
     cfg.simulation.checkpoint_interval_ticks = 25
